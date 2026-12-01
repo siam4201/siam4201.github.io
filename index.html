@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siam Sarker — Software &amp; ML Developer</title>
+  <meta name="description" content="Portfolio of Siam Sarker — Final Year CSE Undergraduate focusing on PyTorch, Multimodal AI, AI Agents, and Systems Programming." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <nav class="nav">
+        <a href="#" class="nav-brand">siam.</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#opensource">Open Source</a>
+          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </button>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <p class="eyebrow">Dhaka, Bangladesh</p>
+        <h1>Siam Sarker</h1>
+        <p class="subtitle">Final Year CSE Undergraduate · Software, AI/ML &amp; Systems</p>
+        <p class="bio">
+          Pursuing a career in software development and applied machine learning. I build multimodal deep learning systems with PyTorch, explore AI agents, and contribute to low-level graphics compatibility layers in Rust.
+        </p>
+        <div class="hero-actions">
+          <a href="mailto:Siamsarker36@gmail.com" class="btn btn-primary">Email Me</a>
+          <button id="copy-email" class="btn btn-ghost" data-email="Siamsarker36@gmail.com">Copy Email</button>
+          <a href="https://github.com/siam4201" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="projects" class="section">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="card-list">
+          <article class="card">
+            <div class="card-header">
+              <h3>Multimodal Medical Foundational Model</h3>
+              <a href="https://mmfm-omni.wittycoast-79d420de.malaysiawest.azurecontainerapps.io/" target="_blank" rel="noopener noreferrer" class="card-link">Live App ↗</a>
+            </div>
+            <p class="card-desc">Deployed multimodal medical foundational model application hosted on Azure Container Apps.</p>
+            <div class="tags">
+              <span>Multimodal AI</span>
+              <span>Healthcare</span>
+              <span>Azure Container Apps</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Dual Surface-Subsurface Adapter (DSSA)</h3>
+              <a href="https://github.com/siam4201/DSSA-LUCAS" target="_blank" rel="noopener noreferrer" class="card-link">GitHub ↗</a>
+            </div>
+            <p class="card-desc">Multimodal fusion architecture combining surface and subsurface representations using an EfficientNet-B0 backbone.</p>
+            <div class="tags">
+              <span>PyTorch</span>
+              <span>EfficientNet-B0</span>
+              <span>Multimodal Fusion</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Road Pavement Crack Detection</h3>
+              <a href="https://github.com/siam4201/Road-damage-Detection-Using-CNNN" target="_blank" rel="noopener noreferrer" class="card-link">GitHub ↗</a>
+            </div>
+            <p class="card-desc">Semantic segmentation pipeline for detecting road pavement damage and cracks using U-Net and Albumentations.</p>
+            <div class="tags">
+              <span>PyTorch</span>
+              <span>U-Net</span>
+              <span>Albumentations</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3>Handwritten Digit Detection</h3>
+              <a href="https://github.com/siam4201/Handwritten-digit-detection" target="_blank" rel="noopener noreferrer" class="card-link">GitHub ↗</a>
+            </div>
+            <p class="card-desc">Machine learning pipeline for recognizing and classifying handwritten digits.</p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Computer Vision</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="opensource" class="section">
+        <h2 class="section-title">Open Source</h2>
+        <div class="card-list">
+          <article class="card">
+            <div class="card-header">
+              <h3>XCL — Xbox → Windows Compatibility Layer</h3>
+              <span class="badge">PR #2321 Merged · #2328 Open</span>
+            </div>
+            <p class="card-desc">Contributed to the Direct3D 12 shader recompiler written in Rust.</p>
+            <div class="tags">
+              <span>Rust</span>
+              <span>Direct3D 12</span>
+              <span>Shader Recompiler</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="research" class="section">
+        <h2 class="section-title">Research &amp; Publications</h2>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-meta">5th ICECTE 2026</div>
+            <div class="timeline-content">
+              <h3>Comparative Study of Logistic Regression and a Hybrid SiEBERT-RoBERTa Model for Multiclass Sentiment Analysis</h3>
+              <p>Attended and presented research paper at the 5th International Conference on Electrical, Computer &amp; Telecommunication Engineering.</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-meta">Ongoing</div>
+            <div class="timeline-content">
+              <h3>University Research Collaborations</h3>
+              <p>Working on multiple research papers under university professors at AIUB.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div>
+            <h3 class="skills-label">Technical</h3>
+            <div class="tags">
+              <span>Python</span>
+              <span>PyTorch</span>
+              <span>AI Agents</span>
+              <span>Rust</span>
+              <span>Computer Vision</span>
+              <span>Multimodal ML</span>
+            </div>
+          </div>
+          <div>
+            <h3 class="skills-label">Languages</h3>
+            <div class="tags">
+              <span>Bangla</span>
+              <span>English</span>
+              <span>Hindi</span>
+              <span>Japanese</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <ul class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-meta">Expected Apr 2027</div>
+            <div class="timeline-content">
+              <h3>American International University-Bangladesh (AIUB)</h3>
+              <p>B.Sc. in Computer Science and Engineering · Dhaka, Bangladesh</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-meta">Jan 2022</div>
+            <div class="timeline-content">
+              <h3>Willes Little Flower School and College</h3>
+              <p>H.S.C. in Science · Dhaka, Bangladesh</p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-meta">Apr 2019</div>
+            <div class="timeline-content">
+              <h3>Faizur Rahman Ideal Institute</h3>
+              <p>S.S.C. in Science · Dhaka, Bangladesh</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-content">
+        <span>Siam Sarker · <a href="mailto:Siamsarker36@gmail.com">Siamsarker36@gmail.com</a> · +01705173951</span>
+        <a href="https://github.com/siam4201" target="_blank" rel="noopener noreferrer">github.com/siam4201</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
