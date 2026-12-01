@@ -3,12 +3,10 @@
   const toggleBtn = document.getElementById("theme-toggle");
   const copyBtn = document.getElementById("copy-email");
 
-  // Initialize theme from localStorage or system preference
+  // Default to light pastel theme unless user explicitly toggled dark
   const savedTheme = localStorage.getItem("theme");
   if (savedTheme) {
     root.setAttribute("data-theme", savedTheme);
-  } else if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
-    root.setAttribute("data-theme", "dark");
   }
 
   if (toggleBtn) {
